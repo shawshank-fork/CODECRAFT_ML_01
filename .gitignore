@@ -1,0 +1,4 @@
+# Ignore checkpoints and system files
+.ipynb_checkpoints/
+__pycache__/
+*.pkl
