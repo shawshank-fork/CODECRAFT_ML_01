@@ -14,8 +14,8 @@ Link: https://www.kaggle.com/c/house-prices-advanced-regression-techniques/data
 
 ## Model Workflow
 1. Data loading and exploration
-2. Feature selection
-3. Train-test split
+2. Feature selection 
+3. Train-test splitting
 4. Data scaling using StandardScaler
 5. Model training using Linear Regression
 6. Model evaluation (MAE, MSE, RMSE, R² score)
